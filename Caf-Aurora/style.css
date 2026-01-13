@@ -4,24 +4,24 @@
 
 /*GLOBAL*/
 
-*{
+* {
     box-sizing: border-box;
 }
 
-html{
+html {
     background-color: aqua;
 }
 
-body{
+body {
     margin: 0;
     height: 100%;
 }
 
-img{
+img {
     max-width: 100%;
 }
 
-h2{
+h2 {
     font-family: 'Playfair Display', serif;
     font-size: 16px;
     font-weight: 400;
@@ -30,7 +30,7 @@ h2{
     margin: 0;
 }
 
-h3{
+h3 {
     font-family: 'Playfair Display', serif;
     font-size: 15px;
     font-weight: 400;
@@ -40,7 +40,7 @@ h3{
     margin-bottom: 0;
 }
 
-article{
+article {
     position: relative;
     display: block;
     align-items: center;
@@ -54,10 +54,10 @@ article{
 
 /*HOME*/
 
-.topbar{
+.topbar {
     display: flex;
     justify-content: space-between;
-    width: 390px;
+    width: 100%;
     padding: 12px;
     background-color: white;
     top: 0;
@@ -66,7 +66,7 @@ article{
     z-index: 10;
 }
 
-.header{
+.header {
     position: relative;
     height: 460px;
     padding-top: 50px;
@@ -75,7 +75,7 @@ article{
     justify-content: flex-end;
 }
 
-.header::before {
+.header::before  {
     content: "";
     position: absolute;
     top: 0;
@@ -84,16 +84,16 @@ article{
     width: 100%;
     height: 100%;
 
-    background-color: rgba(0, 0, 0, 0.50); 
+    background-color: rgba(0, 0, 0, 0.50);
     z-index: 1;
 }
 
 
-.header__div{
+.header__div {
     position: absolute;
 }
 
-.header__button{
+.header__button {
     position: absolute;
     inset: 0 0 auto auto;
     background-color: #D4A574;
@@ -106,7 +106,7 @@ article{
 
 }
 
-.header__button__text{
+.header__button__text {
     font-family: 'Inter', sans-serif;
     font-size: 14px;
     font-weight: 300;
@@ -116,14 +116,14 @@ article{
     margin: 0;
 }
 
-.header__text{
+.header__text {
     position: relative;
     color: white;
     padding: 24px;
     z-index: 5;
 }
 
-.header__text__title{
+.header__text__title {
     font-family: 'Playfair Display', serif;
     font-size: 40px;
     font-weight: 200;
@@ -131,14 +131,14 @@ article{
     margin: 0;
 }
 
-.header__text__subtitle{
+.header__text__subtitle {
     font-family: 'Inter', sans-serif;
     font-size: 16px;
     font-weight: 300;
     margin: 1 0 4 0;
 }
 
-.categories{
+.categories {
     width: 390;
     height: 140;
     background-color: #FEFAF6;
@@ -146,18 +146,18 @@ article{
     padding-left: 16px;
 }
 
-.categories__header{
+.categories__header {
     display: flex;
     align-items: center;
 }
 
-.categories__header__svg{
+.categories__header__svg {
     width: 16;
     height: 16;
     margin-left: 6px;
 }
 
-.categories__ul{
+.categories__ul {
     list-style: none;
     font-family: 'Inter', sans-serif;
     font-size: 16px;
@@ -167,44 +167,44 @@ article{
     gap: 10px;
 }
 
-.categories__element{
+.categories__element {
     margin: 0;
     text-align: center;
-    padding: 8px 20px; 
+    padding: 8px 20px;
     height: 44;
     border-radius: 33554400px;
     border-width: 2px;
     background-color: #FFFFFF;
     border: 2px solid #ececec;
     display: flex;
-    justify-content: center; 
-    align-items: center; 
+    justify-content: center;
+    align-items: center;
 }
 
-.selected{
+.selected {
     background-color: #2D5A27;
     color: #FFFFFF;
 }
 
-.our-products{
+.our-products {
     background-color: #FEFAF6;
     padding: 0 16px 0 16px ;
     height: 624px;
 }
 
-.our-products__grid{
+.our-products__grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); 
-    grid-template-rows: repeat(2, auto);  
-    gap: 18px; 
-    padding-top: 16px;  
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 18px;
+    padding-top: 16px;
 }
 
-.our-products__title{
+.our-products__title {
     margin-left: 12px;
 }
 
-.our-products__text{
+.our-products__text {
     font-family: Inter;
     font-weight: 400;
     font-size: 12.8px;
@@ -215,7 +215,7 @@ article{
     margin-bottom: 6px;
 }
 
-.our-products__price{
+.our-products__price {
     font-family: Playfair Display;
     font-weight: 400;
     font-size: 17.6px;
@@ -223,11 +223,11 @@ article{
     margin: 0 0 22px 12px ;
 }
 
-.our-products__img{
+.our-products__img {
     border-radius: 16px 16px 0 0;
 }
 
-.our-products__button__popular{
+.our-products__button__popular {
     position: absolute;
     inset: 0 0 auto auto;
     background-color: #D4A574;
@@ -238,11 +238,11 @@ article{
     margin-top: 10px;
     margin-right: 8px;
     display: flex;
-    justify-content: center; 
+    justify-content: center;
     align-items: center;
 }
 
-.our-products__button__vegan{
+.our-products__button__vegan {
     position: absolute;
     inset: 0 0 auto auto;
     background-color: #28A745;
@@ -253,11 +253,11 @@ article{
     margin-top: 10px;
     margin-right: 8px;
     display: flex;
-    justify-content: center; 
+    justify-content: center;
     align-items: center;
 }
 
-.our-products__button__text{
+.our-products__button__text {
     font-family: Inter;
     font-weight: 400;
     font-size: 10.4px;
@@ -265,7 +265,7 @@ article{
     margin: 0;
 }
 
-.toggle-nav{
+.toggle-nav {
     width: 390px;
     height: 57px;
     background-color: #FFFFFF;
@@ -276,7 +276,7 @@ article{
     left: 0;
 }
 
-.toggle-nav__flex{
+.toggle-nav__flex {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -284,14 +284,14 @@ article{
 
 }
 
-.toggle-nav_img{
+.toggle-nav_img {
     width: 24;
     height: 24;
 }
 
 /*PRODUCT*/
 
-.topbar__product{
+.topbar__product {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -303,7 +303,7 @@ article{
     left: 0;
 }
 
-.topbar__product__title{
+.topbar__product__title {
     font-family: 'Playfair Display', serif;
     font-size: 15px;
     font-weight: 400;
@@ -311,7 +311,7 @@ article{
     color: #1A1A1A;
 }
 
-.product__img{
+.product__img {
     position: fixed;
     top: 0;
     left: 0;
@@ -320,38 +320,38 @@ article{
     margin-top: 64px;
 }
 
-.product__img__size{
+.product__img__size {
     width: 390px;
     height: 295px;
 }
 
-.product{
+.product {
     margin-top: 324px;
     background-color:#FEFAF6 ;
     padding: 48px 24px 48px 24px;
     border-radius: 24px 24px 0 0;
 }
 
-.product__content__title{
+.product__content__title {
     font-family: Playfair Display;
     font-weight: 200;
     font-size: 32px;
     height: 48px;
 }
 
-.product__content__review{
+.product__content__review {
     display: flex;
     align-items: center;
     gap: 8px;
     width: 24px;
 }
 
-.product__content__star{
+.product__content__star {
     width: 20;
     height: 20;
 }
 
-.product__content__num{
+.product__content__num {
     font-family: Inter;
     font-weight: 400;
     font-size: 16px;
@@ -359,7 +359,7 @@ article{
     margin: 0;
 }
 
-.product__content__price{
+.product__content__price {
     font-family: Playfair Display;
     font-weight: 400;
     font-size: 32px;
@@ -368,7 +368,7 @@ article{
     margin-top: 16px;
 }
 
-.product__content__text{
+.product__content__text {
     font-family: Inter;
     font-weight: 400;
     font-size: 16px;
@@ -377,21 +377,21 @@ article{
     width: 327px;
 }
 
-.product__divider{
+.product__divider {
     width: 327px;
     margin-top: 24px;
 }
 
-.product__ingredients{
+.product__ingredients {
     margin-top: 24px;
 }
 
-.product__ingredients__ul{
+.product__ingredients__ul {
     list-style: none;
     padding: 0;
 }
 
-.product__ingredients__li{
+.product__ingredients__li {
     display: flex;
     align-items: center;
     width: 327;
@@ -408,23 +408,23 @@ article{
     color: #1A1A1A;
 }
 
-.white{
+.white {
     background-color: #FFFFFF;
 }
 
-.add-to-cart__number{
+.add-to-cart__number {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 48px;
-    
+
     font-family: Playfair Display;
     font-weight: 200;
     font-size: 24px;
     color: #1A1A1A;
 }
 
-.add-to-cart__button{
+.add-to-cart__button {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -445,7 +445,7 @@ article{
 
 /* CONTACTO*/
 
-.topbar__contact{
+.topbar__contact {
     display: flex;
     justify-content: left;
     align-items: center;
@@ -463,18 +463,18 @@ article{
     color: #1A1A1A;
 }
 
-.topbar__contact__title{
+.topbar__contact__title {
     width: 370px;
     text-align: center;
 }
 
-.contact{
+.contact {
     margin-top: 60px;
     background-color:#FEFAF6 ;
     padding: 48px 24px 48px 24px;
 }
 
-.contact__header__title{
+.contact__header__title {
     font-family: Playfair Display;
     font-weight: 200;
     font-size: 32px;
@@ -482,7 +482,7 @@ article{
     color: #1A1A1A;
 }
 
-.contact__header__text{
+.contact__header__text {
     font-family: Inter;
     font-weight: 400;
     font-size: 16px;
@@ -490,14 +490,14 @@ article{
     color: #666666;
 }
 
-.contact_register__titles{
+.contact_register__titles {
     font-family: Inter;
     font-weight: 400;
     font-size: 16px;
     color: #1A1A1A;
 }
 
-.contact_register__textbox{
+.contact_register__textbox {
     display: flex;
     align-items: center;
     width: 327;
@@ -514,20 +514,20 @@ article{
     color: #1A1A1A80;
 }
 
-.message{
+.message {
     height: 172px;
     align-items: flex-start;
 }
 
-.message__text{
+.message__text {
     margin: 0;
 }
 
-.red_texbox{
+.red_texbox {
     border: 2px solid #DC3545;
 }
 
-.contact_register__text{
+.contact_register__text {
     font-family: Inter;
     font-weight: 400;
     font-size: 14px;
@@ -536,7 +536,7 @@ article{
     color: #666666;
 }
 
-.message__text__red{
+.message__text__red {
     color: #DC3545;
     text-align: left;
 }
